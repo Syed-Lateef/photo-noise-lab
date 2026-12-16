@@ -1,0 +1,20 @@
+[
+  {
+    "Noise SD": 10,
+    "Noisy (dB)": 28.22,
+    "Blur (dB)": 28.79,
+    "Patches (dB)": 32.73
+  },
+  {
+    "Noise SD": 25,
+    "Noisy (dB)": 20.6,
+    "Blur (dB)": 27.17,
+    "Patches (dB)": 28.66
+  },
+  {
+    "Noise SD": 45,
+    "Noisy (dB)": 15.99,
+    "Blur (dB)": 24.54,
+    "Patches (dB)": 25.91
+  }
+]
